@@ -1,0 +1,21 @@
+# Secrets
+.env
+.env.*
+
+# Python environments
+venv/
+.venv/
+
+# IDE
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Runtime data
+data/app.db
+data/documents/
+
+# Temporary files
+*.log

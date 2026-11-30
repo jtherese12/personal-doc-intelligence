@@ -1,0 +1,17 @@
+
+name: doc-intel
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - scikit-learn
+  - pip
+  - pip:
+      - -r requirements.txt
+      - --index-url https://download.pytorch.org/whl/cpu
+      - torch==2.10.0
